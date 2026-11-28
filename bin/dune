@@ -1,0 +1,4 @@
+(executable
+ (public_name AOC2018)
+ (name main)
+ (libraries AOC2018))
