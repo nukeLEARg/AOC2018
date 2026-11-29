@@ -1,4 +1,10 @@
-(executable
- (public_name AOC2018)
- (name main)
- (libraries AOC2018))
+(executables
+ (names Runner Day01 Day02 Day03 Day04)
+ (preprocess
+  (pps ppx_jane))
+ (libraries advent core core_unix))
+
+(env
+ (dev
+  (flags
+   (:standard -warn-error -A))))

@@ -1,2 +1,6 @@
 (library
- (name AOC2018))
+ (name advent)
+ (preprocess
+  (pps ppx_jane))
+ (libraries core re sexplib)
+ (modules Advent))
